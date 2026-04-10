@@ -135,8 +135,8 @@ export default function App() {
             <div className="relative h-[500px] lg:h-[600px] w-full rounded-sm overflow-hidden border border-white/10 shadow-2xl group">
               <div className="absolute inset-0 bg-[#0A2240]/40 group-hover:bg-[#0A2240]/20 transition-all duration-700 z-10"></div>
               <img
-                src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=1287&auto=format&fit=crop"
-                alt="Director in the field"
+                src="/hero.jpg"
+                alt="Director Dale Armstrong in the field in Ukraine"
                 className="absolute inset-0 w-full h-full object-cover object-center transform scale-105 group-hover:scale-100 transition-transform duration-1000 grayscale opacity-80"
               />
               <div className="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-[#0A2240] to-transparent z-20">
